@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ngonidzashe Mangudya&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 376, Total Commits  (last year) : 3805, Total PRs: 761, Total Issues: 223, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 376, Total Commits  (last year) : 3806, Total PRs: 761, Total Issues: 223, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 12.591915409965372;
+        stroke-dashoffset: 12.591912371210938;
       }
     }
   
