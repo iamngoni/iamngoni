@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ngonidzashe Mangudya&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 382, Total Commits  (last year) : 3962, Total PRs: 767, Total Issues: 223, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 383, Total Commits  (last year) : 3952, Total PRs: 768, Total Issues: 223, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 12.440871689380312;
+        stroke-dashoffset: 12.411666848862481;
       }
     }
   
@@ -155,7 +155,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >382</text>
+      >383</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -185,7 +185,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >767</text>
+      >768</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
